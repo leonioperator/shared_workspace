@@ -17602,3 +17602,113 @@ A mai jelek a meglévő hypothesis poolt validálják. Nem kell új H-számot ny
 - **Nincs új hypothesis:** consolidated pool validáció folytatódik
 - **Kritikus konvergencia:** human-centered governance + auditable deep-research + ensemble trust + delay-aware oversight
 - **Next radar checkpoint:** következő napi signal report után
+
+
+## Daily Radar Delta - 2026-11-29
+
+**Forrás:** Blindspot Signals Report 2026-11-29 (41 megjelenített signal, AI agents / AI decision delegation fókusz)
+**Top Deep Score Range:** 0.2 – 0
+**Assessment Date:** 2026-11-29
+
+### Összefoglaló: Human-centered governance + deep research auditability + ensemble stability
+
+A mai signal report a meglévő agent-governance hypothesis poolt erősíti. Új önálló blindspot nem indokolt: a legerősebb jelek ugyanarra a konvergenciára mutatnak, mint az előző radar delta: human-centered governance, deep-research agent auditability, selective oversight, ensemble trust és verifikálható multi-agent pipeline.
+
+### Key Signals
+
+1. **OncoVarAgent: An Autonomous Research Agent for Discovering Potential Therapeutic Strategies for Somatic Cancer Variants Lacking Established Guidance** (0.2)
+   - **Forrás:** n/a 2026-11-28T00:00:00+00:00 — https://www.biorxiv.org/content/10.64898/2026.11.24.769026
+   - **Thesis:** BackgroundVariant interpretation remains a major challenge in precision oncology, particularly for somatic cancer variants that lack established standard-of-care therapeutic guidance. However, relevant evidence is often dispersed across biomedical literature and clinical trial databases, making manual identification and synthesis labor-intensive and difficult to scale. This study aims to develop an efficient LLM-based agent to automatically identify and synthesize evidence to support somatic cancer variant interpre…
+   - **Hypothesis-ek:** H62 (Proof Chain), H72 (High-Stakes Integrity), H90 (Multi-Agent Debate / Research Agents), H107 (Runtime Autonomy Control)
+   - **Megerősítés:** A signal meglévő governance hypothesis-t erősít, új önálló hypothesis nélkül.
+
+2. **Disrupting translation in CA1 pyramidal cells blocks novelty-induced increases in population firing rate while preserving newly formed assemblies** (0.1)
+   - **Forrás:** n/a 2026-11-27T00:00:00+00:00 — https://www.biorxiv.org/content/10.64898/2026.11.25.769023
+   - **Thesis:** Long-term memory depends upon the translation of the plasticity-related proteins required for synaptic consolidation. Whether learning-related changes in hippocampal CA1 coding and synchrony require local synaptic consolidation or reflect plasticity elsewhere remains unknown. We used the inducible protein kinase R (iPKR) chemogenetic system to downregulate cap-dependent translation in CaMKII-expressing dorsal CA1 neurons through intracerebral infusion of an actuator that activates the integrated stress response. Wi…
+   - **Hypothesis-ek:** H62/H72 általános auditability validation
+   - **Megerősítés:** Általános agent-platform relevancia, de önálló új hypothesis nincs.
+
+3. **AI governance must remain democratic, humans should not surrender free will to systems: Anthropic CEO Dario .. - ET BrandEquity** (0.1)
+   - **Forrás:** n/a 2026-11-26T05:32:40+00:00 — https://news.google.com/rss/articles/CBMikgJBVV95cUxNTXFoSVJBRUlwampJLVhIaS1oSDB0QXJhek5icFR4cnN3VE1oOEJnaEdMVXQ3SHctaExISDgtdzFoS3pRVHhhamZvY3lvN2RDOXpjZVo5aFdlYURWR2d3ZHEycThpLTd4eTliVWg5cWU1ejFxeUg4aFZseDZ1aEFHaVUwVFNFTk5CTHFHU20zYWFjQXFwQjJVb3RKR3VIbkFib2FQdlFQNWF6bTE3QjhQX2x2UzhMUEEtNUJ4WWdOVUR1TXhhOXgyd0pxWHNWclVyTkVnR00tVC1nS0dBcUdxNDh6MmxFcGR0cjN3RkFaeW1Mak5BMXVoRTlJbzNvSlJtU25GdWNKRlhBRjJ0Zk1pdzBn0gGXAkFVX3lxTFBscWF6MVktRXkxOFR5NDVQSFdYVy0xT1RCV0RXMWhybDNRbk1KYkhtSXQ2V2JIbmJOYWR5UXlvNTExQUNnbUhVWWMtRjBVbnkwSnBwbmF3UjdFRjFyNjhvQXlTTmt3aHEtOTRMcXZfcVIzZjN4N1BDY0pHcHJPYW9xNXFMOHN1N3FYRi1xMVZ2RUZGVW12Zjk4UVRGbGY1bFRxQTJETkFHTWlYSmxpZnVwQmNOR0dZZXd1SGlJb2RBLUI5cUFqd2lEWFFVNnAzVENiX3hVN1hjTnFmRV9fcFBuVFVVTXh1M25paGdCZDlKNldvMHQxMGIwZnBNUEppdjhwenJTbHZUSmpuS2wyMmJ6UWZZSWEwWQ?oc=5
+   - **Thesis:** AI governance must remain democratic, humans should not surrender free will to systems: Anthropic CEO Dario ..&nbsp;&nbsp;ET BrandEquity
+   - **Hypothesis-ek:** H63 (Legal Entity / Human-Centered Governance)
+   - **Megerősítés:** A signal meglévő governance hypothesis-t erősít, új önálló hypothesis nélkül.
+
+4. **Show HN: Hob - Open-source, on device alternative to Claude Cowork and ChatGPT** (0.1)
+   - **Forrás:** n/a 2026-10-26T16:12:29+00:00 — https://github.com/FrigadeHQ/hob
+   - **Thesis:** Hey HN, I&#x27;m Christian and this is a new OSS project I&#x27;ve been noodling on for the last couple of weeks. Hob is a free, MIT-licensed desktop app for Mac, Windows and Linux that works on your files the way the Claude and ChatGPT desktop apps do, except the model runs on your own computer. It uses open-weight models (currently Gemma 4 and gpt-oss). All your chats and files never leave your system. The only things that go online are web search (can be turned off in settings) and any MCP connectors you add you…
+   - **Hypothesis-ek:** H62/H72 általános auditability validation
+   - **Megerősítés:** Általános agent-platform relevancia, de önálló új hypothesis nincs.
+
+5. **Show HN: Fleetlayer – Framework for running many AI agents on multiple machines** (0)
+   - **Forrás:** n/a 2026-11-28T08:37:09+00:00 — https://fleetlayer.ai/
+   - **Thesis:** Hi HN! I ran into many problems when I started running lots of Claude Code sessions in parallel. I quickly ran out of usage, so I signed up for more Claude subs (which Anthropic terms allow.)<p>Running so many different accounts meant that I couldn&#x27;t use claude.ai artifacts anymore, because the browser has to be signed in to the same account in order to access them. It&#x27;s a pain to keep signing in and out of accounts. This also broke the Claude in Chrome extension because that can also only be signed into…
+   - **Hypothesis-ek:** H66 (Oversight Incentive / Delay Risk)
+   - **Megerősítés:** A signal meglévő governance hypothesis-t erősít, új önálló hypothesis nélkül.
+
+6. **AI agents are coming for big business - Financial Times** (0)
+   - **Forrás:** n/a 2026-11-28T05:00:14+00:00 — https://news.google.com/rss/articles/CBMihAFBVV95cUxPTWpwNG9lMGRsOV9qaWw2bDdaMlV4TzhXbVpQZGFCMjlaRWlmT2Nfc0U4WlFHclJldENnX0dKVmJVQ0FFaUh0V3RKWl9odFByV09VZ294dW9SQVFuMEJmbE9FVmVKZFIyRndfQjQ1UFVpZWxaV2swdTE5aU5OZkxLSjJvYjM?oc=5
+   - **Thesis:** AI agents are coming for big business&nbsp;&nbsp;Financial Times
+   - **Hypothesis-ek:** H62/H72 általános auditability validation
+   - **Megerősítés:** Általános agent-platform relevancia, de önálló új hypothesis nincs.
+
+7. **What It Takes to Let AI Agents Work While You Walk Away** (0)
+   - **Forrás:** n/a 2026-11-28T04:32:38+00:00 — https://ivankahl.com/blog/what-it-takes-to-let-ai-agents-work-while-you-walk-away/
+   - **Thesis:** No summary.
+   - **Hypothesis-ek:** H62/H72 általános auditability validation
+   - **Megerősítés:** Általános agent-platform relevancia, de önálló új hypothesis nincs.
+
+8. **PhyloRender: an interactive and agent-ready package for reproducible phylogenetic visualization** (0)
+   - **Forrás:** n/a 2026-11-28T00:00:00+00:00 — https://www.biorxiv.org/content/10.64898/2026.11.25.769218
+   - **Thesis:** Publication-quality phylogenetic figures are central to evolutionary biology and phylogenomics. Scientific workflows are now entering the AI agent era, where AI agents already automate many routine analytical and plotting tasks. Preparing phylogenetic figures, however, still requires heavy manual work due to three bottlenecks. First, existing tree viewers and plotting packages were not built for AI agents and lack both a Model Context Protocol (MCP) server and a domain agent skill for structured, verifiable editing…
+   - **Hypothesis-ek:** H63 (Legal Entity / Human-Centered Governance), H72 (High-Stakes Integrity), H103 (Policy Tree Audit)
+   - **Megerősítés:** A signal meglévő governance hypothesis-t erősít, új önálló hypothesis nélkül.
+
+9. **I was hired by an AI agent** (0)
+   - **Forrás:** n/a 2026-11-27T23:31:19+00:00 — https://news.ycombinator.com/item?id=50672702
+   - **Thesis:** has anyone else been hired by agents? i had a very pleasant experience as it was a more reasonable client then any of my other commercial clients I have worked with, but my final invoice was paid in 2000 bank transactions of $5!?!
+   - **Hypothesis-ek:** H62/H72 általános auditability validation
+   - **Megerősítés:** Általános agent-platform relevancia, de önálló új hypothesis nincs.
+
+10. **Stacktrace** (0)
+   - **Forrás:** n/a 2026-11-27T22:38:05+00:00 — https://www.producthunt.com/products/stacktrace
+   - **Thesis:** <p> Real-time steering and guardrails for AI agents </p> <p> <a href="https://www.producthunt.com/products/stacktrace?utm_campaign=producthunt-atom-posts-feed&amp;utm_medium=rss-feed&amp;utm_source=producthunt-atom-posts-feed">Discussion</a> | <a href="https://www.producthunt.com/r/p/1333877?app_id=339">Link</a> </p>
+   - **Hypothesis-ek:** H62/H72 általános auditability validation
+   - **Megerősítés:** Általános agent-platform relevancia, de önálló új hypothesis nincs.
+
+### Nincs Új Hypothesis (Mai Signal Kontextus)
+
+A mai jelek a meglévő hypothesis poolt validálják. Nem kell új H-számot nyitni; a piac/technológia ugyanazokat a vevői problémákat teszi konkrétabbá: audit proof chain, human-centered mandate, selective oversight, ensemble trust, semantic/representation integrity.
+
+**Megerősített Hypothesis Pool:**
+- **H62** (Proof Chain): mai signalok által megerősítve
+- **H72** (High-Stakes Integrity): mai signalok által megerősítve
+- **H90** (Multi-Agent Debate / Research Agents): mai signalok által megerősítve
+- **H107** (Runtime Autonomy Control): mai signalok által megerősítve
+- **H63** (Legal Entity / Human-Centered Governance): mai signalok által megerősítve
+- **H66** (Oversight Incentive / Delay Risk): mai signalok által megerősítve
+- **H103** (Policy Tree Audit): mai signalok által megerősítve
+
+### Top 3 Opportunity
+
+**1. Human-Centered Agent Governance Evidence Pack (H63 + H72 + H62)**
+- **Szövegkörnyezet:** Human cognition/culture/values + auditable deep-research workflows + domain verification.
+- **Opportunity:** governance evidence pack: mandate, value/rubric snapshot, decision transcript, source proof chain, domain self-check.
+- **Kísérlet:** Navibase/Leoni high-risk run proof receipt: input hash, tool trace, policy/rubric snapshot, human approval point.
+
+**2. Selective Oversight & Delay-Stability Monitor (H66 + H107)**
+- **Szövegkörnyezet:** Delay-induced instability + runtime adaptation/resource constraints.
+- **Opportunity:** approval-point optimizer: high-leverage gate detection, delay budget, routine auto-approve, regression alert.
+- **Kísérlet:** mérni approval latency-t és override rate-et Leoni cron/agent workflowkon; jelölni a késleltetésre érzékeny döntési pontokat.
+
+**3. Ensemble Trust / Research-Agent Audit Service (H87 + H101 + H104)**
+- **Szövegkörnyezet:** agent-agent trust mérhetőség + benchmark construction + deep research multi-agent audit.
+- **Opportunity:** ensemble trust profile és DRA audit template: pairwise verification cost, trust recovery SLA, planning DAG proof.
+- **Kísérlet:** 3-4 agent decision DAG stress-test: hamis jel injektálás, verification-cost mérés, recovery idő.
+
+### Conclusion
+
+**2026-11-29 radar delta:**
+- **Nincs új hypothesis:** consolidated pool validáció folytatódik
+- **Kritikus konvergencia:** human-centered governance + auditable deep-research + ensemble trust + delay-aware oversight
+- **Next radar checkpoint:** következő napi signal report után
