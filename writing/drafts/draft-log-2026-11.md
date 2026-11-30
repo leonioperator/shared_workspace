@@ -17,3 +17,5 @@ updated_at: '2026-11-02T07:00:01.484666+00:00'
 - 2026-11-15 | elkezdodott | elkezdodott-2026-11-15-ai-agent-deterministicus-vegrehajtas.md
 - 2026-11-22 | vinczetamas | vinczetamas-2026-11-22-kontrollalt-ai-operator-kkv.md
 - 2026-11-22 | elkezdodott | elkezdodott-2026-11-22-ai-agent-deterministicus-vegrehajtas.md
+- 2026-11-29 | vinczetamas | vinczetamas-2026-11-29-kontrollalt-ai-operator-kkv.md
+- 2026-11-29 | elkezdodott | elkezdodott-2026-11-29-ai-agent-deterministicus-vegrehajtas.md
