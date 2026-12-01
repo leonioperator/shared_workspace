@@ -17827,3 +17827,113 @@ A mai jelek a meglévő hypothesis poolt validálják. Nem kell új H-számot ny
 - **Nincs új hypothesis:** consolidated pool validáció folytatódik
 - **Kritikus konvergencia:** human-centered governance + auditable deep-research + ensemble trust + delay-aware oversight
 - **Next radar checkpoint:** következő napi signal report után
+
+
+## Daily Radar Delta - 2026-12-01
+
+**Forrás:** Blindspot Signals Report 2026-12-01 (43 megjelenített signal, AI agents / AI decision delegation fókusz)
+**Top Deep Score Range:** 0.3 – 0
+**Assessment Date:** 2026-12-01
+
+### Összefoglaló: Human-centered governance + deep research auditability + ensemble stability
+
+A mai signal report a meglévő agent-governance hypothesis poolt erősíti. Új önálló blindspot nem indokolt: a legerősebb jelek ugyanarra a konvergenciára mutatnak, mint az előző radar delta: human-centered governance, deep-research agent auditability, selective oversight, ensemble trust és verifikálható multi-agent pipeline.
+
+### Key Signals
+
+1. **ReasModel: An Asynchronous Multi-Agent System for End-to-End Mathematical Modeling** (0.3)
+   - **Forrás:** n/a 2026-11-26T05:25:01+00:00 — https://arxiv.org/abs/2611.35569
+   - **Thesis:** Mathematical modeling requires the integration of domain knowledge, mathematical reasoning, data analysis, executable computation, and scientific communication into a coherent solution. We present ReasModel, an end-to-end agent that coordinates specialized modeler, coder, and writer roles through asynchronous multi-type scheduling. Its 3-layer communication and grounding mechanism combines coordinator-mediated information forwarding, indexed per-agent workspaces, and artifact metadata to preserve modeling decisions…
+   - **Hypothesis-ek:** H62 (Proof Chain), H72 (High-Stakes Integrity), H107 (Runtime Autonomy Control)
+   - **Megerősítés:** A signal meglévő governance hypothesis-t erősít, új önálló hypothesis nélkül.
+
+2. **Large Language Models as Preprocessing Optimisers in Clinical Spectroscopy** (0.2)
+   - **Forrás:** n/a 2026-11-30T00:00:00+00:00 — https://www.biorxiv.org/content/10.64898/2026.11.19.765453
+   - **Thesis:** AO_SCPLOWBSTRACTC_SCPLOWClinical spectroscopy has emerged as a powerful tool across biomedical research, with applications spanning from disease diagnosis and screening, to biomarker detection, therapeutic monitoring and intraoperative assessment. However, despite substantial progress, the analysis of spectroscopic data remains a major bottleneck, with current workflows still heavily reliant on trial and error, expert intuition and prior experience. Here, we introduce a multi-agent, large language model (LLM) frame…
+   - **Hypothesis-ek:** H62 (Proof Chain), H72 (High-Stakes Integrity), H104 (Meta-Agent Decomposition), H107 (Runtime Autonomy Control)
+   - **Megerősítés:** A signal meglévő governance hypothesis-t erősít, új önálló hypothesis nélkül.
+
+3. **HPE and Deliverance AI train up autonomous agents - SiliconANGLE** (0.1)
+   - **Forrás:** n/a 2026-11-30T23:16:00+00:00 — https://news.google.com/rss/articles/CBMijwFBVV95cUxQVGxUV0N6MmktNjZsQmY3MGFyZWk5UDVCSjB3ZU9qVy0yUG9fdUpQWXlfN0ZHUWpPaUxHcUtGQ2t5M0pScW1zOGtGUVYtMzYyV2dkMHBWSW5qYlZ0a0tVcWFZZW9MT2JaRFM1akxTdXhlRnZMeXFPaWQ5R2hmaU5vNDJqdnZZVk1uSHVISDgtRQ?oc=5
+   - **Thesis:** HPE and Deliverance AI train up autonomous agents&nbsp;&nbsp;SiliconANGLE
+   - **Hypothesis-ek:** H107 (Runtime Autonomy Control)
+   - **Megerősítés:** A signal meglévő governance hypothesis-t erősít, új önálló hypothesis nélkül.
+
+4. **A self-evolving agentic AI system for spatial multi-omics analysis** (0.1)
+   - **Forrás:** n/a 2026-11-30T00:00:00+00:00 — https://www.biorxiv.org/content/10.64898/2026.11.28.769826
+   - **Thesis:** Agentic AI systems have shown promising capability in bioinformatics and genomics analysis, however, their capacity is limited to automating standard pipelines for well-established assays and tasks. Genomics assay technologies advance rapidly to profile more molecular readouts at finer spatial resolution, faster than existing agentic AI systems can adapt. We present ConTexture, a self-evolving agentic AI framework designed to adapt to new spatial multi-omics assays beyond the training data of its backbone large lan…
+   - **Hypothesis-ek:** H62 (Proof Chain), H72 (High-Stakes Integrity), H104 (Meta-Agent Decomposition), H107 (Runtime Autonomy Control)
+   - **Megerősítés:** A signal meglévő governance hypothesis-t erősít, új önálló hypothesis nélkül.
+
+5. **RoboMite: Benchmarking Agentic Robots in Multi-Turn Manipulation with Cross-Task Dependencies** (0.1)
+   - **Forrás:** n/a 2026-11-27T08:05:25+00:00 — https://arxiv.org/abs/2611.37041
+   - **Thesis:** Recent advances in agentic robots have demonstrated strong manipulation capabilities by integrating foundation models with low-level control policies. However, existing manipulation benchmarks predominantly evaluate agents through isolated task episodes, leaving their ability to leverage accumulated experience across successive tasks insufficiently explored. To bridge this gap, we introduce RoboMite, a benchmark for multi-round interdependent manipulation task evaluation, where later tasks depend on information acq…
+   - **Hypothesis-ek:** H62 (Proof Chain), H104 (Meta-Agent Decomposition)
+   - **Megerősítés:** A benchmark-konstrukció maga is verifikálható multi-agent pipeline lesz; H104 és H62 közvetlenül erősödik.
+
+6. **Ask, Forget, Repair: What Provenance-Gated Agent Memory Costs Across Six Language Models** (0.1)
+   - **Forrás:** n/a 2026-11-26T17:09:18+00:00 — https://arxiv.org/abs/2611.36401
+   - **Thesis:** An agent with long-term memory can be poisoned in one session and exploited in a later one. A common defense is to record where each memory came from and to stop untrusted memories from driving consequential actions. Prior work shows that such defenses block attacks; much less is known about what they cost, or how much of the protection comes from the model and how much from the runtime. We run six current language models from four vendors as the agent in one 60-session synthetic back-office workload with 150 plant…
+   - **Hypothesis-ek:** H107 (Runtime Autonomy Control)
+   - **Megerősítés:** A signal meglévő governance hypothesis-t erősít, új önálló hypothesis nélkül.
+
+7. **WeaveMX: Zero-Code Orchestration of Structured Multi-Agent Systems for Asset Generation** (0.1)
+   - **Forrás:** n/a 2026-11-26T08:59:16+00:00 — https://arxiv.org/abs/2611.35783
+   - **Thesis:** Single-prompt Large Language Model (LLM) inference works well for self-contained queries, but generating complex, multi-part digital assets requires coordinated multi-agent systems (MAS). Existing tools pull in two directions. Code-centric state graphs demand heavy engineering and costly optimization. Open-ended harnesses and single-agent loops avoid that cost, yet suffer from inconsistent runs, lossy handoffs, and poor visibility into progress. As a remedy, this paper presents WeaveMX (Multi-agent eXecution), a de…
+   - **Hypothesis-ek:** H104 (Meta-Agent Decomposition), H107 (Runtime Autonomy Control)
+   - **Megerősítés:** A signal meglévő governance hypothesis-t erősít, új önálló hypothesis nélkül.
+
+8. **TIMA: Test-Time Internalization for Agentic Memory** (0.1)
+   - **Forrás:** n/a 2026-11-26T07:51:21+00:00 — https://arxiv.org/abs/2611.35707
+   - **Thesis:** Agentic memory is critical for accumulating and reusing experience in LLM agents across long interaction horizons and related tasks. While latent-memory approaches offer a compact representation of such experience without incurring additional context overhead, existing methods are designed to encode transient in-context states or rely on pre-trained modules that remain fixed at test time to inject experiential representations. Consequently, an effective mechanism for continually refining reusable latent memory from…
+   - **Hypothesis-ek:** H62 (Proof Chain), H100 (Latent Communication Security), H106 (Policy Tree Transparency)
+   - **Megerősítés:** A signal meglévő governance hypothesis-t erősít, új önálló hypothesis nélkül.
+
+9. **When Does a Memory Descendant Need Repair? Structural Lineage vs. Stale State in Persistent Agent Memory** (0.1)
+   - **Forrás:** n/a 2026-11-26T02:52:14+00:00 — https://arxiv.org/abs/2611.35443
+   - **Thesis:** Persistent LLM agents reuse intermediate conclusions stored across interactions. When a source fact is corrected, these conclusions may remain active and mislead later answers. Dependency-guided repair traces the source's structural descendants, but does reliable repair require recording the full lineage? We distinguish historical dependency, update sensitivity, and stored-state error, then compare provenance graphs under a fixed repair operator in controlled memory lifecycles and public multi-hop tasks. In the con…
+   - **Hypothesis-ek:** H63 (Legal Entity / Human-Centered Governance)
+   - **Megerősítés:** A signal meglévő governance hypothesis-t erősít, új önálló hypothesis nélkül.
+
+10. **Amazon launches AI-native Docs, Sheets, and Slides to challenge Microsoft and Google** (0)
+   - **Forrás:** n/a 2026-11-30T13:47:50+00:00 — https://techcrunch.com/2026/11/30/amazon-launches-ai-native-docs-sheets-and-slides-to-challenge-microsoft-and-google/
+   - **Thesis:** AWS says the AI agents within the tools, dubbed Quick, can play an active role in these tools.
+   - **Hypothesis-ek:** H62/H72 általános auditability validation
+   - **Megerősítés:** Általános agent-platform relevancia, de önálló új hypothesis nincs.
+
+### Nincs Új Hypothesis (Mai Signal Kontextus)
+
+A mai jelek a meglévő hypothesis poolt validálják. Nem kell új H-számot nyitni; a piac/technológia ugyanazokat a vevői problémákat teszi konkrétabbá: audit proof chain, human-centered mandate, selective oversight, ensemble trust, semantic/representation integrity.
+
+**Megerősített Hypothesis Pool:**
+- **H62** (Proof Chain): mai signalok által megerősítve
+- **H72** (High-Stakes Integrity): mai signalok által megerősítve
+- **H107** (Runtime Autonomy Control): mai signalok által megerősítve
+- **H104** (Meta-Agent Decomposition): mai signalok által megerősítve
+- **H100** (Latent Communication Security): mai signalok által megerősítve
+- **H106** (Policy Tree Transparency): mai signalok által megerősítve
+- **H63** (Legal Entity / Human-Centered Governance): mai signalok által megerősítve
+
+### Top 3 Opportunity
+
+**1. Human-Centered Agent Governance Evidence Pack (H63 + H72 + H62)**
+- **Szövegkörnyezet:** Human cognition/culture/values + auditable deep-research workflows + domain verification.
+- **Opportunity:** governance evidence pack: mandate, value/rubric snapshot, decision transcript, source proof chain, domain self-check.
+- **Kísérlet:** Navibase/Leoni high-risk run proof receipt: input hash, tool trace, policy/rubric snapshot, human approval point.
+
+**2. Selective Oversight & Delay-Stability Monitor (H66 + H107)**
+- **Szövegkörnyezet:** Delay-induced instability + runtime adaptation/resource constraints.
+- **Opportunity:** approval-point optimizer: high-leverage gate detection, delay budget, routine auto-approve, regression alert.
+- **Kísérlet:** mérni approval latency-t és override rate-et Leoni cron/agent workflowkon; jelölni a késleltetésre érzékeny döntési pontokat.
+
+**3. Ensemble Trust / Research-Agent Audit Service (H87 + H101 + H104)**
+- **Szövegkörnyezet:** agent-agent trust mérhetőség + benchmark construction + deep research multi-agent audit.
+- **Opportunity:** ensemble trust profile és DRA audit template: pairwise verification cost, trust recovery SLA, planning DAG proof.
+- **Kísérlet:** 3-4 agent decision DAG stress-test: hamis jel injektálás, verification-cost mérés, recovery idő.
+
+### Conclusion
+
+**2026-12-01 radar delta:**
+- **Nincs új hypothesis:** consolidated pool validáció folytatódik
+- **Kritikus konvergencia:** human-centered governance + auditable deep-research + ensemble trust + delay-aware oversight
+- **Next radar checkpoint:** következő napi signal report után
