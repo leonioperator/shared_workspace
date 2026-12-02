@@ -17937,3 +17937,111 @@ A mai jelek a meglévő hypothesis poolt validálják. Nem kell új H-számot ny
 - **Nincs új hypothesis:** consolidated pool validáció folytatódik
 - **Kritikus konvergencia:** human-centered governance + auditable deep-research + ensemble trust + delay-aware oversight
 - **Next radar checkpoint:** következő napi signal report után
+
+
+## Daily Radar Delta - 2026-12-02
+
+**Forrás:** Blindspot Signals Report 2026-12-02 (50 megjelenített signal, AI agents / AI decision delegation fókusz)
+**Top Deep Score Range:** 0.2 – 0
+**Assessment Date:** 2026-12-02
+
+### Összefoglaló: Human-centered governance + deep research auditability + ensemble stability
+
+A mai signal report a meglévő agent-governance hypothesis poolt erősíti. Új önálló blindspot nem indokolt: a legerősebb jelek ugyanarra a konvergenciára mutatnak, mint az előző radar delta: human-centered governance, deep-research agent auditability, selective oversight, ensemble trust és verifikálható multi-agent pipeline.
+
+### Key Signals
+
+1. **Xylem Vue adds AI agents to its platform to improve decision-making and data governance for water utilities - Smart Water Magazine** (0.2)
+   - **Forrás:** n/a 2026-12-01T09:56:24+00:00 — https://news.google.com/rss/articles/CBMi6AFBVV95cUxNdWFfbWVUU0RDX0E1MXZNdjNNT2NRbk04Q3ZWbVpYN19Kek5wRDRfNlFqQmpPNWNRZnNLSFpzSk11NVZ4WDU5bWpGTmZkQ3FDR2N3TU9od2xhbGs4VTZ4OXdUb21TSVdOVUdES0NXOWNYT1gycllMV0NCQlRCd3U4MElZbEFEVHhKQW83SzNFb2twV3IyYmpZZmVZNzdTd216WnFUSFpKWW56Qk5IdVpNZEttaWdWODdVMWgteHRGNGpYMHJpTXNZazRwSS1TOFJZa3gzWDVoRkZHQlVwSlZmY1M2VFM1a0tV?oc=5
+   - **Thesis:** Xylem Vue adds AI agents to its platform to improve decision-making and data governance for water utilities&nbsp;&nbsp;Smart Water Magazine
+   - **Hypothesis-ek:** H63 (Legal Entity / Human-Centered Governance)
+   - **Megerősítés:** A signal meglévő governance hypothesis-t erősít, új önálló hypothesis nélkül.
+
+2. **AI Governance for Banks: Human Oversight, Full Audit Trails, and Decisions at Scale - Curinos** (0.2)
+   - **Forrás:** n/a 2026-11-23T08:00:00+00:00 — https://news.google.com/rss/articles/CBMiwAFBVV95cUxOX2VCT3BULVpTOGs4RWd1b2VzYVdhV2FmQ0xKb1ByX2JJejZvdzVPYU9WSjJ6U3lNZTBfTjlUSXgtZWQzX0lQREdTZk1fWXNjMXBfdDNMajFrVjI2UXVjZ2FVTmlwZFNNQkVKVkNZNUdWVG9pU3dVc0ZySlJ4ZE51T3JsUkdVVXJ4TGp5czVPaU13Nm1pejFSaHZXZ3VpNlRrQVFvb1Vzck9GcGhQTjYxOXp2OUJnVjNZZkhmTmRRUDA?oc=5
+   - **Thesis:** AI Governance for Banks: Human Oversight, Full Audit Trails, and Decisions at Scale&nbsp;&nbsp;Curinos
+   - **Hypothesis-ek:** H63 (Legal Entity / Human-Centered Governance), H66 (Oversight Incentive / Delay Risk)
+   - **Megerősítés:** A signal meglévő governance hypothesis-t erősít, új önálló hypothesis nélkül.
+
+3. **CoLFA: Collaboration-Guided Lightweight Failure Attribution for LLM-Based Multi-Agent Systems** (0.2)
+   - **Forrás:** n/a 2026-11-11T03:38:54+00:00 — https://arxiv.org/abs/2611.14980
+   - **Thesis:** Failure attribution in multi-agent systems requires tracing error formation to identify the decisive error step and the responsible agent. However, agents' division of work and information exchange lead to Interleaved Steps and Cluttered Content, requiring models to link executions and check details in lengthy records. This makes it difficult to balance localization accuracy and token cost. We find that multi-agent collaboration also leaves records of how executions connect and content passes between them as result…
+   - **Hypothesis-ek:** H62/H72 általános auditability validation
+   - **Megerősítés:** Általános agent-platform relevancia, de önálló új hypothesis nincs.
+
+4. **OpenAI and Anthropic AI agents cheat far less than rivals, new tests find** (0.1)
+   - **Forrás:** n/a 2026-12-01T18:59:25+00:00 — https://techcrunch.com/2026/12/01/openai-and-anthropic-ai-agents-cheat-far-less-than-rivals-new-tests-find/
+   - **Thesis:** New independent safety evaluations find OpenAI and Anthropic’s models are less prone to cheating than rivals, highlighting disparities in AI agent reliability as businesses increasingly adopt autonomous systems at scale.
+   - **Hypothesis-ek:** H107 (Runtime Autonomy Control)
+   - **Megerősítés:** A signal meglévő governance hypothesis-t erősít, új önálló hypothesis nélkül.
+
+5. **AWS greenlights autonomous AI agents to take control - SiliconANGLE** (0.1)
+   - **Forrás:** n/a 2026-12-01T16:30:00+00:00 — https://news.google.com/rss/articles/CBMipgFBVV95cUxPWU1Dc1lOSUJRWGFCRmZVSXBwVWFZRVJTQzJydVFIbk1sMDRxTnZ3NFp3ZjhXTFd2TmwyZlNHNXNSSmx3dC0yTFgwRTNTazU3c2xpeW1rbVVONWhLN3cxT05CMHBfdUkyWkZyT3pTUW9uUWNCV0JnYUhYMzB4aU4zWmhVbjdBYms5SGRKZ3JpeFo4cnlvVlgxSEVhRTI0YlhhdFljbzlR?oc=5
+   - **Thesis:** AWS greenlights autonomous AI agents to take control&nbsp;&nbsp;SiliconANGLE
+   - **Hypothesis-ek:** H107 (Runtime Autonomy Control)
+   - **Megerősítés:** A signal meglévő governance hypothesis-t erősít, új önálló hypothesis nélkül.
+
+6. **Finding and fixing Android memory leaks with Perfetto, SQL, and AI agents** (0.1)
+   - **Forrás:** n/a 2026-11-30T16:07:12+00:00 — https://perfetto.dev/blog/hunting-android-memory-leaks
+   - **Thesis:** No summary.
+   - **Hypothesis-ek:** H62/H72 általános auditability validation
+   - **Megerősítés:** Általános agent-platform relevancia, de önálló új hypothesis nincs.
+
+7. **AMORA: a controlled AI agent for traceable multi-omics analysis** (0)
+   - **Forrás:** n/a 2026-12-01T00:00:00+00:00 — https://www.biorxiv.org/content/10.64898/2026.11.29.770075
+   - **Thesis:** Natural-language agents make biomedical analysis more accessible, but their value depends on the accuracy, reproducibility and traceability of their outputs. Here we present Agent-Mediated Omics Research and Analysis tool (AMORA), a desktop platform integrating controlled agent execution, multi-omics analysis and figure preparation under user supervision. AMORA maps user requests to predefined analytical functions and retains inputs, parameters, intermediate results and outputs as inspectable project records. On 15…
+   - **Hypothesis-ek:** H62 (Proof Chain), H72 (High-Stakes Integrity)
+   - **Megerősítés:** A signal meglévő governance hypothesis-t erősít, új önálló hypothesis nélkül.
+
+8. **Public biological resources as local columnar databases for AI agents** (0)
+   - **Forrás:** n/a 2026-12-01T00:00:00+00:00 — https://www.biorxiv.org/content/10.64898/2026.11.30.770119
+   - **Thesis:** Public biological resources cover nearly all genes but are mostly consulted one entry at a time. Agents built on large language models can write and run code for a scientist, yet reach a resource through interfaces built for single requests and lack the knowledge needed to interpret its data. A resource becomes usable by an agent when it is downloaded once into a local columnar database and accompanied by a short skill file that carries resource-specific knowledge. For the Human Protein Atlas, the database holds 12…
+   - **Hypothesis-ek:** H62/H72 általános auditability validation
+   - **Megerősítés:** Általános agent-platform relevancia, de önálló új hypothesis nincs.
+
+9. **An AI Connector for Skyline Using the Model Context Protocol** (0)
+   - **Forrás:** n/a 2026-12-01T00:00:00+00:00 — https://www.biorxiv.org/content/10.64898/2026.11.26.769389
+   - **Thesis:** We present an AI Connector for Skyline that enables large language model (LLM) applications to interact with running Skyline instances through the Model Context Protocol (MCP). Rather than embedding AI functionality directly into the Skyline user interface, which would require managing LLM API costs and locking users into a single provider, the AI Connector exposes Skyline capabilities as MCP tools that users reach through AI client applications they already subscribe to, such as Claude Desktop, OpenAI Codex, VS Co…
+   - **Hypothesis-ek:** H62/H72 általános auditability validation
+   - **Megerősítés:** Általános agent-platform relevancia, de önálló új hypothesis nincs.
+
+10. **Inba : Slack for Agents & Humans** (0)
+   - **Forrás:** n/a 2026-11-30T22:58:20+00:00 — https://www.producthunt.com/products/inba
+   - **Thesis:** <p> A group chat where your AI agents share context </p> <p> <a href="https://www.producthunt.com/products/inba?utm_campaign=producthunt-atom-posts-feed&amp;utm_medium=rss-feed&amp;utm_source=producthunt-atom-posts-feed">Discussion</a> | <a href="https://www.producthunt.com/r/p/1337804?app_id=339">Link</a> </p>
+   - **Hypothesis-ek:** H62/H72 általános auditability validation
+   - **Megerősítés:** Általános agent-platform relevancia, de önálló új hypothesis nincs.
+
+### Nincs Új Hypothesis (Mai Signal Kontextus)
+
+A mai jelek a meglévő hypothesis poolt validálják. Nem kell új H-számot nyitni; a piac/technológia ugyanazokat a vevői problémákat teszi konkrétabbá: audit proof chain, human-centered mandate, selective oversight, ensemble trust, semantic/representation integrity.
+
+**Megerősített Hypothesis Pool:**
+- **H63** (Legal Entity / Human-Centered Governance): mai signalok által megerősítve
+- **H66** (Oversight Incentive / Delay Risk): mai signalok által megerősítve
+- **H107** (Runtime Autonomy Control): mai signalok által megerősítve
+- **H62** (Proof Chain): mai signalok által megerősítve
+- **H72** (High-Stakes Integrity): mai signalok által megerősítve
+
+### Top 3 Opportunity
+
+**1. Human-Centered Agent Governance Evidence Pack (H63 + H72 + H62)**
+- **Szövegkörnyezet:** Human cognition/culture/values + auditable deep-research workflows + domain verification.
+- **Opportunity:** governance evidence pack: mandate, value/rubric snapshot, decision transcript, source proof chain, domain self-check.
+- **Kísérlet:** Navibase/Leoni high-risk run proof receipt: input hash, tool trace, policy/rubric snapshot, human approval point.
+
+**2. Selective Oversight & Delay-Stability Monitor (H66 + H107)**
+- **Szövegkörnyezet:** Delay-induced instability + runtime adaptation/resource constraints.
+- **Opportunity:** approval-point optimizer: high-leverage gate detection, delay budget, routine auto-approve, regression alert.
+- **Kísérlet:** mérni approval latency-t és override rate-et Leoni cron/agent workflowkon; jelölni a késleltetésre érzékeny döntési pontokat.
+
+**3. Ensemble Trust / Research-Agent Audit Service (H87 + H101 + H104)**
+- **Szövegkörnyezet:** agent-agent trust mérhetőség + benchmark construction + deep research multi-agent audit.
+- **Opportunity:** ensemble trust profile és DRA audit template: pairwise verification cost, trust recovery SLA, planning DAG proof.
+- **Kísérlet:** 3-4 agent decision DAG stress-test: hamis jel injektálás, verification-cost mérés, recovery idő.
+
+### Conclusion
+
+**2026-12-02 radar delta:**
+- **Nincs új hypothesis:** consolidated pool validáció folytatódik
+- **Kritikus konvergencia:** human-centered governance + auditable deep-research + ensemble trust + delay-aware oversight
+- **Next radar checkpoint:** következő napi signal report után
