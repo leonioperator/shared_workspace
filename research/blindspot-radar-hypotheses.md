@@ -18378,3 +18378,114 @@ A mai jelek a meglévő hypothesis poolt validálják. Nem kell új H-számot ny
 - **Nincs új hypothesis:** consolidated pool validáció folytatódik
 - **Kritikus konvergencia:** human-centered governance + auditable deep-research + ensemble trust + delay-aware oversight
 - **Next radar checkpoint:** következő napi signal report után
+
+
+## Daily Radar Delta - 2026-12-16
+
+**Forrás:** Blindspot Signals Report 2026-12-16 (60 megjelenített signal, AI agents / AI decision delegation fókusz)
+**Top Deep Score Range:** 0.4 – 0.1
+**Assessment Date:** 2026-12-16
+
+### Összefoglaló: Human-centered governance + deep research auditability + ensemble stability
+
+A mai signal report a meglévő agent-governance hypothesis poolt erősíti. Új önálló blindspot nem indokolt: a legerősebb jelek ugyanarra a konvergenciára mutatnak, mint az előző radar delta: human-centered governance, deep-research agent auditability, selective oversight, ensemble trust és verifikálható multi-agent pipeline.
+
+### Key Signals
+
+1. **Learning Coordination from Drift in LLM-Based Multi-Agent Systems** (0.4)
+   - **Forrás:** n/a 2026-12-13T07:54:08+00:00 — https://arxiv.org/abs/2612.20517
+   - **Thesis:** Large language model (LLM)-based multi-agent systems have shown strong collaborative capabilities through communication, planning, and role specialization. However, improving individual decisions does not necessarily ensure stable team behavior over long-horizon interactions. Under partial observability, locally plausible decisions can become mutually incompatible over time, resulting in conflicting sub-goals, redundant work, and progress-free execution loops. We refer to these recurring failures as coordination dr…
+   - **Hypothesis-ek:** H102 (Semantic Drift), H105 (Decentralized Governance)
+   - **Megerősítés:** A signal meglévő governance hypothesis-t erősít, új önálló hypothesis nélkül.
+
+2. **LinkAgent 1.0: Bridging Continuous Human-Robot Interaction and Long-Horizon Embodied Task Execution** (0.3)
+   - **Forrás:** n/a 2026-12-14T17:42:23+00:00 — https://arxiv.org/abs/2612.22771
+   - **Thesis:** As robots are deployed at scale in real-world services, they must track evolving requirements from multiple users across interleaved topics and execute long-horizon tasks from environmental feedback. However, speaker switching and interruptions often cause requirements to be misattributed and unfinished topics to be lost, while long-horizon execution demands tracking step dependencies, adapting to mid-task changes, and verifying goal completion. To bridge this gap, we propose LinkAgent 1.0, an embodied multi-agent…
+   - **Hypothesis-ek:** H62 (Proof Chain), H90 (Multi-Agent Debate / Research Agents)
+   - **Megerősítés:** A signal meglévő governance hypothesis-t erősít, új önálló hypothesis nélkül.
+
+3. **RxMAS: An Evidence-Driven Multi-Agent System for Traceable Medication Recommendation** (0.3)
+   - **Forrás:** n/a 2026-12-14T15:24:08+00:00 — https://arxiv.org/abs/2612.22478
+   - **Thesis:** Medication recommendation is an important task in clinical decision support, aiming to identify a safe medication set for the target visit. Existing methods have improved predictive performance and medical reasoning. However, most methods still provide limited traceable evidence for specific medication choices and make little distinction among different medication needs. To address these limitations, we propose RxMAS, an evidence-driven multi-agent system for traceable medication recommendation. RxMAS treats the co…
+   - **Hypothesis-ek:** H62 (Proof Chain)
+   - **Megerősítés:** A signal meglévő governance hypothesis-t erősít, új önálló hypothesis nélkül.
+
+4. **ELG: Lineage-Aware Governance for Intent Fidelity in Multi-Agent Systems** (0.3)
+   - **Forrás:** n/a 2026-12-14T12:11:21+00:00 — https://arxiv.org/abs/2612.22093
+   - **Thesis:** A delegated multi-agent workflow can drift from a user's request even when every downstream output appears reasonable in its immediate context. We study this root-conditioned failure and introduce Execution Lineage Governance (ELG), a monitoring framework built around observable execution records. Its Neural-Symbolic Divergence Estimator combines a frozen semantic representation, predicate-status evidence from a non-oracle judge, and two rounds of relation-aware propagation over recorded delegation edges. On ILD-Be…
+   - **Hypothesis-ek:** H62 (Proof Chain), H63 (Legal Entity / Human-Centered Governance), H72 (High-Stakes Integrity), H102 (Semantic Drift)
+   - **Megerősítés:** A signal meglévő governance hypothesis-t erősít, új önálló hypothesis nélkül.
+
+5. **AtomHarness: Atomic-Level Harnessing for Efficient Agentic Robots** (0.2)
+   - **Forrás:** n/a 2026-12-14T18:59:36+00:00 — https://arxiv.org/abs/2612.22959
+   - **Thesis:** Agentic robots have rapidly gained traction in robot manipulation. An LLM agent perceives the scene through tools and controls the arm with analytic primitives, often with a frozen vision-language-action model (VLA) as one more primitive. Such systems are robust where end-to-end policies are not. However, this robustness comes from calling the LLM at every step, which makes them expensive and slow. We ask whether the LLM is actually needed at every step. To answer this, we split a task into atomic actions (atoms),…
+   - **Hypothesis-ek:** H62/H72 általános auditability validation
+   - **Megerősítés:** Általános agent-platform relevancia, de önálló új hypothesis nincs.
+
+6. **RTGR: Request, Teach, Ground, and Reuse for Agentic Robot Skill Learning through Kinesthetic Teaching** (0.2)
+   - **Forrás:** n/a 2026-12-13T15:53:54+00:00 — https://arxiv.org/abs/2612.20904
+   - **Thesis:** LLM-based coding agents operate robots by automatically generating, executing, and reusing skill code. It discovers the useful motion skill through trial and error. However, there are challenges in real-world scenarios, where obstacles and the robot's own physical constraints require specific motions that agents struggle to discover. In this case, human's direct physical guides to the robot can be a direct supervision as Kinesthetic teaching, but demonstrating an entire task is labor-intensive and yields scene-spec…
+   - **Hypothesis-ek:** H107 (Runtime Autonomy Control)
+   - **Megerősítés:** A signal meglévő governance hypothesis-t erősít, új önálló hypothesis nélkül.
+
+7. **SEALSQ Corp Unveils Post-Quantum Security Strategy to Protect Autonomous AI Agents - Quiver Quantitative** (0.1)
+   - **Forrás:** n/a 2026-12-15T14:00:00+00:00 — https://news.google.com/rss/articles/CBMitgFBVV95cUxPQWhyUlpqNlVLT1g5TTVDU1FBZTF3UnNJY0t4a2JNVTNjSGhOR3U0ejFlLW9GNG5ZRktKcEFIVmp0elRQSTRSWUtXQ1NXcEJwcHZ3Y2NIRjd2WHJaZlktRDhPTFpCMklHYm91WFFteGhiX2hza2hWTTB2M2ZRRVU4NUlTZlBONTdFUDdieVZ2TXBVMk0xelEzdmZ1WGNXYzlMRDFOcnFvUXdpLTV4a3JwYklUSEZpQQ?oc=5
+   - **Thesis:** SEALSQ Corp Unveils Post-Quantum Security Strategy to Protect Autonomous AI Agents&nbsp;&nbsp;Quiver Quantitative
+   - **Hypothesis-ek:** H107 (Runtime Autonomy Control)
+   - **Megerősítés:** A signal meglévő governance hypothesis-t erősít, új önálló hypothesis nélkül.
+
+8. **BioSecBench-Structure: Benchmarking the structural reasoning of AI agents for pathogen risk assessment and countermeasure design** (0.1)
+   - **Forrás:** n/a 2026-12-15T00:00:00+00:00 — https://www.biorxiv.org/content/10.64898/2026.12.04.771521
+   - **Thesis:** Structures of pathogen macromolecules guide the design of vaccines, antibodies and drugs, making structural analysis central to pathogen risk assessment and countermeasure development. Whether AI agents can reliably draw conclusions from structural evidence remains an open question. We introduce BioSecBench-Structure, a benchmark of 58 evaluations examining how agents reason from crystal and cryo-EM structures, predicted models and experimental measurements of pathogen targets. Each evaluation pairs a structural qu…
+   - **Hypothesis-ek:** H62 (Proof Chain)
+   - **Megerősítés:** A benchmark-konstrukció maga is verifikálható multi-agent pipeline lesz; H104 és H62 közvetlenül erősödik.
+
+9. **Scaling Native Robot Control in Foundation Models from Pre-Training to Real-Time Deployment** (0.1)
+   - **Forrás:** n/a 2026-12-14T18:58:03+00:00 — https://arxiv.org/abs/2612.22941
+   - **Thesis:** Frontier models such as GPT-6 Astra show that vision-language models (VLMs) can control robots natively as robot-use agents (RUAs), directly outputting end-effector pose targets in native token space without external harnesses or continuous action heads. Yet existing open-weight RUAs apply RL directly to base VLMs without embodied pre-training or multi-task SFT, limiting generalization while requiring slow, multi-second chain-of-thought (CoT) reasoning at every step. We present SPAR (Scaling Pre-training for native…
+   - **Hypothesis-ek:** H62 (Proof Chain), H104 (Meta-Agent Decomposition)
+   - **Megerősítés:** A signal meglévő governance hypothesis-t erősít, új önálló hypothesis nélkül.
+
+10. **Navigate, Communicate, Sense: Motion Control and Physical Layer Design for Bistatic Robotic ISAC** (0.1)
+   - **Forrás:** n/a 2026-12-14T15:10:36+00:00 — https://arxiv.org/abs/2612.22437
+   - **Thesis:** In future 6G networks with native integrated sensing and communication (ISAC), an autonomous agent must navigate, communicate, and sense from a single waveform a base station (BS) sends, as well as act on an estimate that this very waveform has to produce. Every joule steered toward sensing degrades the data link, and every trajectory deviation improves one channel while worsening another. Resolving this three-way conflict is essential. We formalize this as the joint design of wireless resource allocation, beamform…
+   - **Hypothesis-ek:** H107 (Runtime Autonomy Control)
+   - **Megerősítés:** A signal meglévő governance hypothesis-t erősít, új önálló hypothesis nélkül.
+
+### Nincs Új Hypothesis (Mai Signal Kontextus)
+
+A mai jelek a meglévő hypothesis poolt validálják. Nem kell új H-számot nyitni; a piac/technológia ugyanazokat a vevői problémákat teszi konkrétabbá: audit proof chain, human-centered mandate, selective oversight, ensemble trust, semantic/representation integrity.
+
+**Megerősített Hypothesis Pool:**
+- **H102** (Semantic Drift): mai signalok által megerősítve
+- **H105** (Decentralized Governance): mai signalok által megerősítve
+- **H62** (Proof Chain): mai signalok által megerősítve
+- **H90** (Multi-Agent Debate / Research Agents): mai signalok által megerősítve
+- **H63** (Legal Entity / Human-Centered Governance): mai signalok által megerősítve
+- **H72** (High-Stakes Integrity): mai signalok által megerősítve
+- **H107** (Runtime Autonomy Control): mai signalok által megerősítve
+- **H104** (Meta-Agent Decomposition): mai signalok által megerősítve
+
+### Top 3 Opportunity
+
+**1. Human-Centered Agent Governance Evidence Pack (H63 + H72 + H62)**
+- **Szövegkörnyezet:** Human cognition/culture/values + auditable deep-research workflows + domain verification.
+- **Opportunity:** governance evidence pack: mandate, value/rubric snapshot, decision transcript, source proof chain, domain self-check.
+- **Kísérlet:** Navibase/Leoni high-risk run proof receipt: input hash, tool trace, policy/rubric snapshot, human approval point.
+
+**2. Selective Oversight & Delay-Stability Monitor (H66 + H107)**
+- **Szövegkörnyezet:** Delay-induced instability + runtime adaptation/resource constraints.
+- **Opportunity:** approval-point optimizer: high-leverage gate detection, delay budget, routine auto-approve, regression alert.
+- **Kísérlet:** mérni approval latency-t és override rate-et Leoni cron/agent workflowkon; jelölni a késleltetésre érzékeny döntési pontokat.
+
+**3. Ensemble Trust / Research-Agent Audit Service (H87 + H101 + H104)**
+- **Szövegkörnyezet:** agent-agent trust mérhetőség + benchmark construction + deep research multi-agent audit.
+- **Opportunity:** ensemble trust profile és DRA audit template: pairwise verification cost, trust recovery SLA, planning DAG proof.
+- **Kísérlet:** 3-4 agent decision DAG stress-test: hamis jel injektálás, verification-cost mérés, recovery idő.
+
+### Conclusion
+
+**2026-12-16 radar delta:**
+- **Nincs új hypothesis:** consolidated pool validáció folytatódik
+- **Kritikus konvergencia:** human-centered governance + auditable deep-research + ensemble trust + delay-aware oversight
+- **Next radar checkpoint:** következő napi signal report után
