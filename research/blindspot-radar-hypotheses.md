@@ -18489,3 +18489,109 @@ A mai jelek a meglévő hypothesis poolt validálják. Nem kell új H-számot ny
 - **Nincs új hypothesis:** consolidated pool validáció folytatódik
 - **Kritikus konvergencia:** human-centered governance + auditable deep-research + ensemble trust + delay-aware oversight
 - **Next radar checkpoint:** következő napi signal report után
+
+
+## Daily Radar Delta - 2026-12-17
+
+**Forrás:** Blindspot Signals Report 2026-12-17 (52 megjelenített signal, AI agents / AI decision delegation fókusz)
+**Top Deep Score Range:** 0.1 – 0
+**Assessment Date:** 2026-12-17
+
+### Összefoglaló: Human-centered governance + deep research auditability + ensemble stability
+
+A mai signal report a meglévő agent-governance hypothesis poolt erősíti. Új önálló blindspot nem indokolt: a legerősebb jelek ugyanarra a konvergenciára mutatnak, mint az előző radar delta: human-centered governance, deep-research agent auditability, selective oversight, ensemble trust és verifikálható multi-agent pipeline.
+
+### Key Signals
+
+1. **Show HN: Arden, open-source, local-first personal agent for Mac** (0.1)
+   - **Forrás:** n/a 2026-12-16T22:18:39+00:00 — https://github.com/arden-hq/arden
+   - **Thesis:** hey hn,<p>i wanted a personal agent, but i didn&#x27;t want to spend a whole day setting one up. i also don&#x27;t think an agent harness alone is something i should be paying a subscription for.<p>so i built my own and open-sourced the entire stack: desktop app, agent harness, iOS app, relay between devices, memory system, etc you can think of it as free (no subscription for the app itself), opensource alternative to grok bot &#x2F; dots &#x2F; claude duet &#x2F; muse apple silicon only for now, unfortunately<p>ar…
+   - **Hypothesis-ek:** H62 (Proof Chain)
+   - **Megerősítés:** A signal meglévő governance hypothesis-t erősít, új önálló hypothesis nélkül.
+
+2. **CrowdStrike (CRWD) Brings Falcon Protection to Autonomous AI Agents - Yahoo Finance** (0.1)
+   - **Forrás:** n/a 2026-12-16T17:13:51+00:00 — https://news.google.com/rss/articles/CBMiqAFBVV95cUxNVTNBQTVuOUdEN2c2M09yTjVKVVlldmVyaFYwVzIyeU9KNlJrU2FFMERpNlcwdWxqckJwYkYwbGJBTTROWURxV3NmdHNWQ1dOMm5HMVAxTUtYSFJFUS1zMWNVaERPcjN0VWxnOUNURVlnNjBmTENEUGp5V21BQW5TLW15eUNiOFFwX2x5VzV1bVZvWjZsZ0VnLWxTZmd6aHYxcjgtSHlsNGE?oc=5
+   - **Thesis:** CrowdStrike (CRWD) Brings Falcon Protection to Autonomous AI Agents&nbsp;&nbsp;Yahoo Finance
+   - **Hypothesis-ek:** H107 (Runtime Autonomy Control)
+   - **Megerősítés:** A signal meglévő governance hypothesis-t erősít, új önálló hypothesis nélkül.
+
+3. **Zaidi Zabri: AI governance in social finance requires policy framework - IDNFinancials** (0.1)
+   - **Forrás:** n/a 2026-12-16T08:10:00+00:00 — https://news.google.com/rss/articles/CBMirwFBVV95cUxPYkNhck1NQW95ZXo4OHl4QzZRbjg5WnptRXVCcC1mLVFodFlRVkFsUzNHUUJwa1hZTlRnVHA5UGR3dzk3NWpuWXN2c3AxWnZnVnlvcmZKZEpkcWxjdnhnQV9UV1YzS3VnRE1EUnhhR0lPUVVqQzdDdGJ0M21ZWUpUbG1VWWNhUkEwbHpyWHpqZnNGOWNDTkVWeGJWZUdISlY1V2RGS1ZfOXZEVXhNZjNJ?oc=5
+   - **Thesis:** Zaidi Zabri: AI governance in social finance requires policy framework&nbsp;&nbsp;IDNFinancials
+   - **Hypothesis-ek:** H63 (Legal Entity / Human-Centered Governance)
+   - **Megerősítés:** A signal meglévő governance hypothesis-t erősít, új önálló hypothesis nélkül.
+
+4. **OpenAI's Jalapeño posts up to 17x Vera Rubin's efficiency in agentic test** (0)
+   - **Forrás:** n/a 2026-12-17T01:34:50+00:00 — https://mlq.ai/news/openais-jalapeno-posts-up-to-17x-vera-rubins-efficiency-in-agentic-test/
+   - **Thesis:** No summary.
+   - **Hypothesis-ek:** H62/H72 általános auditability validation
+   - **Megerősítés:** Általános agent-platform relevancia, de önálló új hypothesis nincs.
+
+5. **Evaluating AI agents on open-ended computer architecture design** (0)
+   - **Forrás:** n/a 2026-12-16T20:19:19+00:00 — https://arxiv.org/abs/2612.21142
+   - **Thesis:** No summary.
+   - **Hypothesis-ek:** H62/H72 általános auditability validation
+   - **Megerősítés:** Általános agent-platform relevancia, de önálló új hypothesis nincs.
+
+6. **viewtower.ai** (0)
+   - **Forrás:** n/a 2026-12-14T16:13:36+00:00 — https://www.producthunt.com/products/viewtower-ai
+   - **Thesis:** <p> Manage and Sync AI Agent Skills across your team and agents. </p> <p> <a href="https://www.producthunt.com/products/viewtower-ai?utm_campaign=producthunt-atom-posts-feed&amp;utm_medium=rss-feed&amp;utm_source=producthunt-atom-posts-feed">Discussion</a> | <a href="https://www.producthunt.com/r/p/1361399?app_id=339">Link</a> </p>
+   - **Hypothesis-ek:** H62/H72 általános auditability validation
+   - **Megerősítés:** Általános agent-platform relevancia, de önálló új hypothesis nincs.
+
+7. **Agent Max by Animaker** (0)
+   - **Forrás:** n/a 2026-12-11T08:05:38+00:00 — https://www.producthunt.com/products/animaker
+   - **Thesis:** <p> An entire animation studio, packed into one AI agent </p> <p> <a href="https://www.producthunt.com/products/animaker?utm_campaign=producthunt-atom-posts-feed&amp;utm_medium=rss-feed&amp;utm_source=producthunt-atom-posts-feed">Discussion</a> | <a href="https://www.producthunt.com/r/p/1355517?app_id=339">Link</a> </p>
+   - **Hypothesis-ek:** H62/H72 általános auditability validation
+   - **Megerősítés:** Általános agent-platform relevancia, de önálló új hypothesis nincs.
+
+8. **ArtifactKit** (0)
+   - **Forrás:** n/a 2026-12-04T11:51:13+00:00 — https://www.producthunt.com/products/artifactkit
+   - **Thesis:** <p> One home for the artifacts you make with any AI agent </p> <p> <a href="https://www.producthunt.com/products/artifactkit?utm_campaign=producthunt-atom-posts-feed&amp;utm_medium=rss-feed&amp;utm_source=producthunt-atom-posts-feed">Discussion</a> | <a href="https://www.producthunt.com/r/p/1343290?app_id=339">Link</a> </p>
+   - **Hypothesis-ek:** H62/H72 általános auditability validation
+   - **Megerősítés:** Általános agent-platform relevancia, de önálló új hypothesis nincs.
+
+9. **Dew’s new web browser is an Arc alternative with AI agents** (0)
+   - **Forrás:** n/a 2026-12-03T15:17:42+00:00 — https://techcrunch.com/2026/12/03/dews-new-web-browser-is-an-arc-alternative-featuring-ai-agents/
+   - **Thesis:** Dew's new browser, an Arc alternative with AI agents, is available only on Mac with support for Linux and Windows planned.
+   - **Hypothesis-ek:** H62/H72 általános auditability validation
+   - **Megerősítés:** Általános agent-platform relevancia, de önálló új hypothesis nincs.
+
+10. **Jason AI 2.0** (0)
+   - **Forrás:** n/a 2026-12-03T09:41:19+00:00 — https://www.producthunt.com/products/reply-io
+   - **Thesis:** <p> A GTM team of nine specialists inside your AI agent </p> <p> <a href="https://www.producthunt.com/products/reply-io?utm_campaign=producthunt-atom-posts-feed&amp;utm_medium=rss-feed&amp;utm_source=producthunt-atom-posts-feed">Discussion</a> | <a href="https://www.producthunt.com/r/p/1341573?app_id=339">Link</a> </p>
+   - **Hypothesis-ek:** H62/H72 általános auditability validation
+   - **Megerősítés:** Általános agent-platform relevancia, de önálló új hypothesis nincs.
+
+### Nincs Új Hypothesis (Mai Signal Kontextus)
+
+A mai jelek a meglévő hypothesis poolt validálják. Nem kell új H-számot nyitni; a piac/technológia ugyanazokat a vevői problémákat teszi konkrétabbá: audit proof chain, human-centered mandate, selective oversight, ensemble trust, semantic/representation integrity.
+
+**Megerősített Hypothesis Pool:**
+- **H62** (Proof Chain): mai signalok által megerősítve
+- **H107** (Runtime Autonomy Control): mai signalok által megerősítve
+- **H63** (Legal Entity / Human-Centered Governance): mai signalok által megerősítve
+
+### Top 3 Opportunity
+
+**1. Human-Centered Agent Governance Evidence Pack (H63 + H72 + H62)**
+- **Szövegkörnyezet:** Human cognition/culture/values + auditable deep-research workflows + domain verification.
+- **Opportunity:** governance evidence pack: mandate, value/rubric snapshot, decision transcript, source proof chain, domain self-check.
+- **Kísérlet:** Navibase/Leoni high-risk run proof receipt: input hash, tool trace, policy/rubric snapshot, human approval point.
+
+**2. Selective Oversight & Delay-Stability Monitor (H66 + H107)**
+- **Szövegkörnyezet:** Delay-induced instability + runtime adaptation/resource constraints.
+- **Opportunity:** approval-point optimizer: high-leverage gate detection, delay budget, routine auto-approve, regression alert.
+- **Kísérlet:** mérni approval latency-t és override rate-et Leoni cron/agent workflowkon; jelölni a késleltetésre érzékeny döntési pontokat.
+
+**3. Ensemble Trust / Research-Agent Audit Service (H87 + H101 + H104)**
+- **Szövegkörnyezet:** agent-agent trust mérhetőség + benchmark construction + deep research multi-agent audit.
+- **Opportunity:** ensemble trust profile és DRA audit template: pairwise verification cost, trust recovery SLA, planning DAG proof.
+- **Kísérlet:** 3-4 agent decision DAG stress-test: hamis jel injektálás, verification-cost mérés, recovery idő.
+
+### Conclusion
+
+**2026-12-17 radar delta:**
+- **Nincs új hypothesis:** consolidated pool validáció folytatódik
+- **Kritikus konvergencia:** human-centered governance + auditable deep-research + ensemble trust + delay-aware oversight
+- **Next radar checkpoint:** következő napi signal report után
