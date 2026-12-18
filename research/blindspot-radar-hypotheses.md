@@ -18595,3 +18595,112 @@ A mai jelek a meglévő hypothesis poolt validálják. Nem kell új H-számot ny
 - **Nincs új hypothesis:** consolidated pool validáció folytatódik
 - **Kritikus konvergencia:** human-centered governance + auditable deep-research + ensemble trust + delay-aware oversight
 - **Next radar checkpoint:** következő napi signal report után
+
+
+## Daily Radar Delta - 2026-12-18
+
+**Forrás:** Blindspot Signals Report 2026-12-18 (40 megjelenített signal, AI agents / AI decision delegation fókusz)
+**Top Deep Score Range:** 0.2 – 0
+**Assessment Date:** 2026-12-18
+
+### Összefoglaló: Human-centered governance + deep research auditability + ensemble stability
+
+A mai signal report a meglévő agent-governance hypothesis poolt erősíti. Új önálló blindspot nem indokolt: a legerősebb jelek ugyanarra a konvergenciára mutatnak, mint az előző radar delta: human-centered governance, deep-research agent auditability, selective oversight, ensemble trust és verifikálható multi-agent pipeline.
+
+### Key Signals
+
+1. **Weight-Space Programming Diagnoses Hidden Shortcuts in Biological Sequence Models but Neither Rescues Pretrained Generalization nor Compiles Complex Recognition** (0.2)
+   - **Forrás:** n/a 2026-12-16T00:00:00+00:00 — https://www.biorxiv.org/content/10.64898/2026.12.10.772379
+   - **Thesis:** Weight-Space Programming (WSP) is the emerging concept of treating neural network parameters as a readable, editable, and writable program rather than an opaque byproduct of optimization. Although WSP as a concept does not rule out gradients, initial gradient-free demonstrations using reasoning agents have reported striking successes on low-dimensional games, control policies, and small language models. Whether weight-space operations transfer to complex biological sequence modeling remains largely unexplored. Here…
+   - **Hypothesis-ek:** H62 (Proof Chain), H101 (Misinformation / Ensemble Resilience)
+   - **Megerősítés:** A signal meglévő governance hypothesis-t erősít, új önálló hypothesis nélkül.
+
+2. **MetaLM: A Specialized Large Language Model and Agentic System for Generating and Executing Metagenomic Pipelines** (0.2)
+   - **Forrás:** n/a 2026-12-16T00:00:00+00:00 — https://www.biorxiv.org/content/10.64898/2026.12.15.774124
+   - **Thesis:** Background: Metagenomic analysis requires specialized knowledge to select tools, configure parameters, coordinate computational workflows, and interpret biological results. Large language model agents offer a means of translating natural-language research objectives into executable analyses. We investigated whether metagenomics-specific instruction tuning can support this process when combined with structured execution and validation. Results: We developed MetaGen-Inst, a curated dataset of 45,156 instruction-respo…
+   - **Hypothesis-ek:** H62 (Proof Chain), H63 (Legal Entity / Human-Centered Governance), H104 (Meta-Agent Decomposition)
+   - **Megerősítés:** A signal meglévő governance hypothesis-t erősít, új önálló hypothesis nélkül.
+
+3. **Business automation startup Solid raises $6M for autonomous AI agents - SiliconANGLE** (0.1)
+   - **Forrás:** n/a 2026-12-17T12:00:00+00:00 — https://news.google.com/rss/articles/CBMiqAFBVV95cUxOMGVFNEpfQXVneW9qanpVRDVBdVBFR1UzdnFRTHZ6M0ptNU9DWjVORVpYSWgzZ1JCQ1dqcDdIMGZlSDB3V3lFX1Z2Q1BxWXlUazhzRXR2Nm1haHJTME1PSlcwMkJyaENKTk5sSWlpaHRVTHF5TXlYRUw2YUY0ZGs4bnF2SVAxcjFhTGY1YWktdm9TSVQzRzlGVF9MeWRsOFVVVFpXNUJZQ0o?oc=5
+   - **Thesis:** Business automation startup Solid raises $6M for autonomous AI agents&nbsp;&nbsp;SiliconANGLE
+   - **Hypothesis-ek:** H107 (Runtime Autonomy Control)
+   - **Megerősítés:** A signal meglévő governance hypothesis-t erősít, új önálló hypothesis nélkül.
+
+4. **Enabling AI-Driven Scientific Reasoning Through Connected Experimental Data** (0.1)
+   - **Forrás:** n/a 2026-12-16T00:00:00+00:00 — https://www.biorxiv.org/content/10.64898/2026.12.16.772987
+   - **Thesis:** Scientific discovery increasingly depends on connecting experimental measurements to enable integrated analysis, scientific reasoning, and subsequent investigations. However, despite the growing volume and diversity of facility-generated data, fragmentation across acquisition systems, metadata records, and analysis workflows limit their collective use. Here, we introduce a facility-level framework that transforms disconnected experimental measurements into a traceable, computationally accessible resource for artifi…
+   - **Hypothesis-ek:** H62 (Proof Chain), H72 (High-Stakes Integrity)
+   - **Megerősítés:** A signal meglévő governance hypothesis-t erősít, új önálló hypothesis nélkül.
+
+5. **Workflow Design Limits LLM Agent Performance in Cancer Single-Cell RNA Sequencing Annotation** (0.1)
+   - **Forrás:** n/a 2026-12-16T00:00:00+00:00 — https://www.biorxiv.org/content/10.64898/2026.12.14.773953
+   - **Thesis:** Large language models (LLMs) show promise for automated single-cell RNA sequencing annotation, but their performance in cancer datasets and dependence on upstream computational workflows remain poorly characterised. We benchmarked five LLM agents across 73 datasets spanning 14 tumour types, evaluating end-to-end agents that perform their own clustering (BioMaster, Biomni) alongside cluster-conditioned agents that require pre-computed partitions (CASSIA, CellTypeAgent, mLLMCelltype). Under autonomous or standardised…
+   - **Hypothesis-ek:** H62 (Proof Chain), H107 (Runtime Autonomy Control)
+   - **Megerősítés:** A signal meglévő governance hypothesis-t erősít, új önálló hypothesis nélkül.
+
+6. **Beyond Compliance: Norm Internalisation in Multi-Agent Systems** (0.1)
+   - **Forrás:** n/a 2026-12-11T18:59:07+00:00 — https://arxiv.org/abs/2612.19031
+   - **Thesis:** Social norms in multi-agent systems specify expected behaviours, and sanctions promote compliance with them. However, compliance under enforcement does not imply internalisation. A norm is internalised when agents continue to follow it after enforcement stops. We ask whether, and under what sanctioning regimes, learning agents can internalise a norm. We compare centralised individual sanctions, centralised group sanctions, decentralised peer sanctions, and their hybrids. Hybrid enforcement improves compliance when…
+   - **Hypothesis-ek:** H63 (Legal Entity / Human-Centered Governance)
+   - **Megerősítés:** A signal meglévő governance hypothesis-t erősít, új önálló hypothesis nélkül.
+
+7. **Google Workspace will force outside AI agents onto its MCP servers on Feb 1,2027** (0)
+   - **Forrás:** n/a 2026-12-17T22:12:06+00:00 — https://opentools.ai/news/google-workspace-mcp-requirement-february-2027-ai-agents-gmail-drive-30-day-rule-guide
+   - **Thesis:** No summary.
+   - **Hypothesis-ek:** H62/H72 általános auditability validation
+   - **Megerősítés:** Általános agent-platform relevancia, de önálló új hypothesis nincs.
+
+8. **HSBC prevents AI agents from accessing customer accounts - The Guardian** (0)
+   - **Forrás:** n/a 2026-12-17T18:31:00+00:00 — https://news.google.com/rss/articles/CBMiqAFBVV95cUxQWWxxd2RvLVZINjZsZ1MwUjZyeldyVzVOa25Fem1LUGxIVlpuOUF4ZzhsSlktWWtGZHpMaXhZTHRfdXVra0NGZ25SYllSUF91RVUxREN5cUJzNjY5UE12S3RSYnRURVI0ZERFSWR0WTEwSmRaUG1LdU1GQl9STWJockNBZUVmeUN4Z3FJSGFtOF9HZVphaUNkMFdZRjNGVnhqMEJjUkJUTDQ?oc=5
+   - **Thesis:** HSBC prevents AI agents from accessing customer accounts&nbsp;&nbsp;The Guardian
+   - **Hypothesis-ek:** H62/H72 általános auditability validation
+   - **Megerősítés:** Általános agent-platform relevancia, de önálló új hypothesis nincs.
+
+9. **Apple just gave everyone a way to block rogue AI agents. Here’s how to use it - Fast Company** (0)
+   - **Forrás:** n/a 2026-12-16T10:05:13+00:00 — https://news.google.com/rss/articles/CBMivgFBVV95cUxQVjRoVzQyMk5iNHJaT3RIVVRVZFpiLW5LMHVKby1FZ1NWZG1QY1Z5aWVIV2NKdWFiTTNtcUF4UmJzVW1od3BPOEQ3TFdLbmFhMkxtZmZnVFhQR1ZIeWFGck9VX3dXZjZhNHlzN3hpU0FTMVdORm8zY3JLbW5BQklGRGtGVlhKZUEwam1rUklYakJCLTJ2bVZiSGx1MjFkVHhielN6QXJfaDdpazQzYnVubXREbjNFcjV2YVA4ZzlB?oc=5
+   - **Thesis:** Apple just gave everyone a way to block rogue AI agents. Here’s how to use it&nbsp;&nbsp;Fast Company
+   - **Hypothesis-ek:** H62/H72 általános auditability validation
+   - **Megerősítés:** Általános agent-platform relevancia, de önálló új hypothesis nincs.
+
+10. **Ateve** (0)
+   - **Forrás:** n/a 2026-12-15T14:12:03+00:00 — https://www.producthunt.com/products/ateve
+   - **Thesis:** <p> Search built for AI Agents for a fraction of the cost of Exa </p> <p> <a href="https://www.producthunt.com/products/ateve?utm_campaign=producthunt-atom-posts-feed&amp;utm_medium=rss-feed&amp;utm_source=producthunt-atom-posts-feed">Discussion</a> | <a href="https://www.producthunt.com/r/p/1363308?app_id=339">Link</a> </p>
+   - **Hypothesis-ek:** H62/H72 általános auditability validation
+   - **Megerősítés:** Általános agent-platform relevancia, de önálló új hypothesis nincs.
+
+### Nincs Új Hypothesis (Mai Signal Kontextus)
+
+A mai jelek a meglévő hypothesis poolt validálják. Nem kell új H-számot nyitni; a piac/technológia ugyanazokat a vevői problémákat teszi konkrétabbá: audit proof chain, human-centered mandate, selective oversight, ensemble trust, semantic/representation integrity.
+
+**Megerősített Hypothesis Pool:**
+- **H62** (Proof Chain): mai signalok által megerősítve
+- **H101** (Misinformation / Ensemble Resilience): mai signalok által megerősítve
+- **H63** (Legal Entity / Human-Centered Governance): mai signalok által megerősítve
+- **H104** (Meta-Agent Decomposition): mai signalok által megerősítve
+- **H107** (Runtime Autonomy Control): mai signalok által megerősítve
+- **H72** (High-Stakes Integrity): mai signalok által megerősítve
+
+### Top 3 Opportunity
+
+**1. Human-Centered Agent Governance Evidence Pack (H63 + H72 + H62)**
+- **Szövegkörnyezet:** Human cognition/culture/values + auditable deep-research workflows + domain verification.
+- **Opportunity:** governance evidence pack: mandate, value/rubric snapshot, decision transcript, source proof chain, domain self-check.
+- **Kísérlet:** Navibase/Leoni high-risk run proof receipt: input hash, tool trace, policy/rubric snapshot, human approval point.
+
+**2. Selective Oversight & Delay-Stability Monitor (H66 + H107)**
+- **Szövegkörnyezet:** Delay-induced instability + runtime adaptation/resource constraints.
+- **Opportunity:** approval-point optimizer: high-leverage gate detection, delay budget, routine auto-approve, regression alert.
+- **Kísérlet:** mérni approval latency-t és override rate-et Leoni cron/agent workflowkon; jelölni a késleltetésre érzékeny döntési pontokat.
+
+**3. Ensemble Trust / Research-Agent Audit Service (H87 + H101 + H104)**
+- **Szövegkörnyezet:** agent-agent trust mérhetőség + benchmark construction + deep research multi-agent audit.
+- **Opportunity:** ensemble trust profile és DRA audit template: pairwise verification cost, trust recovery SLA, planning DAG proof.
+- **Kísérlet:** 3-4 agent decision DAG stress-test: hamis jel injektálás, verification-cost mérés, recovery idő.
+
+### Conclusion
+
+**2026-12-18 radar delta:**
+- **Nincs új hypothesis:** consolidated pool validáció folytatódik
+- **Kritikus konvergencia:** human-centered governance + auditable deep-research + ensemble trust + delay-aware oversight
+- **Next radar checkpoint:** következő napi signal report után
