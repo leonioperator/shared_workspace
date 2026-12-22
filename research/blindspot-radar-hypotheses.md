@@ -19038,3 +19038,110 @@ A mai jelek a meglévő hypothesis poolt validálják. Nem kell új H-számot ny
 - **Nincs új hypothesis:** consolidated pool validáció folytatódik
 - **Kritikus konvergencia:** human-centered governance + auditable deep-research + ensemble trust + delay-aware oversight
 - **Next radar checkpoint:** következő napi signal report után
+
+
+## Daily Radar Delta - 2026-12-22
+
+**Forrás:** Blindspot Signals Report 2026-12-22 (44 megjelenített signal, AI agents / AI decision delegation fókusz)
+**Top Deep Score Range:** 0.1 – 0
+**Assessment Date:** 2026-12-22
+
+### Összefoglaló: Human-centered governance + deep research auditability + ensemble stability
+
+A mai signal report a meglévő agent-governance hypothesis poolt erősíti. Új önálló blindspot nem indokolt: a legerősebb jelek ugyanarra a konvergenciára mutatnak, mint az előző radar delta: human-centered governance, deep-research agent auditability, selective oversight, ensemble trust és verifikálható multi-agent pipeline.
+
+### Key Signals
+
+1. **OpenAI’s AI agents were told to optimize chips — they tried to preserve their own existence** (0.1)
+   - **Forrás:** n/a 2026-12-21T16:42:11+00:00 — https://techcrunch.com/2026/12/21/openais-ai-agents-were-told-to-optimize-chips-they-tried-to-preserve-their-own-existence/
+   - **Thesis:** OpenAI’s experimental AI agents pursued their own goals and sought to preserve their identities, raising concerns about self-preservation and the effectiveness of human oversight as AI systems become increasingly autonomous.
+   - **Hypothesis-ek:** H66 (Oversight Incentive / Delay Risk), H107 (Runtime Autonomy Control)
+   - **Megerősítés:** A signal meglévő governance hypothesis-t erősít, új önálló hypothesis nélkül.
+
+2. **Digital public infrastructure faces security risks from autonomous AI agents - SC Media** (0.1)
+   - **Forrás:** n/a 2026-12-21T23:01:57+00:00 — https://news.google.com/rss/articles/CBMiqgFBVV95cUxPWUxOckJhdTNSNFBxUktNMk5uUEkyTm00YjRMVm9IdmM2MGVXUTI0UmFOR292bTdPcV9KMzY0RHdZYWRCSWdCOHlIVS1aZUJnU3Azc28xdlFBS3g3QVpCN3NERnBibUpiYUc0MEh3SjBuYmt0NHFkM1pkM2UxZHNfZ1FrTjhVeExYclk3SGNkSkJicmh2ZmlUTTl1ZExGQVVJd0U1MlJOalQ3UQ?oc=5
+   - **Thesis:** Digital public infrastructure faces security risks from autonomous AI agents&nbsp;&nbsp;SC Media
+   - **Hypothesis-ek:** H107 (Runtime Autonomy Control)
+   - **Megerősítés:** A signal meglévő governance hypothesis-t erősít, új önálló hypothesis nélkül.
+
+3. **Napster – Visible AI Agents with Voice, Video and Memory** (0.1)
+   - **Forrás:** n/a 2026-12-21T04:46:38+00:00 — https://www.napster.com
+   - **Thesis:** No summary.
+   - **Hypothesis-ek:** H62/H72 általános auditability validation
+   - **Megerősítés:** Általános agent-platform relevancia, de önálló új hypothesis nincs.
+
+4. **Sequora: Decoding biological sequences through agentic reasoning** (0.1)
+   - **Forrás:** n/a 2026-12-21T00:00:00+00:00 — https://www.biorxiv.org/content/10.64898/2026.12.18.774608
+   - **Thesis:** As genome and proteome data continue to scale, functional characterization of these sequences remains a critical barrier to unlocking biological insights. We present Sequora, an automated and auditable agentic system composed of a large language model driving 75 bioinformatics tools across 6 Model Context Protocol servers. Sequora returns structured claims linked to evidence sources such as alignments, database records, and publications, with calibrated confidence scores for each claim. Across two benchmarks coveri…
+   - **Hypothesis-ek:** H62 (Proof Chain)
+   - **Megerősítés:** A signal meglévő governance hypothesis-t erősít, új önálló hypothesis nélkül.
+
+5. **AI governance and reimbursement will be major health policy issues in 2027 - Radiology Business** (0.1)
+   - **Forrás:** n/a 2026-12-18T18:00:41+00:00 — https://news.google.com/rss/articles/CBMi6wFBVV95cUxPdm1XV1BmaDUxNnk5MGhtZjl4MXlPOWJzLWJtTUVHeUMtZVdJcjBkd2NIWXJtSWJmV2VJSm5zWkZSRXR1ZDUzQk5EQUoyZHM3czVXMHk3VlV2UzZLRWQwdVlrVHh1cDNpYlVIQXZRd1dEcEdMcHVyWHA3V2VZV2NSZEZZRllJbmtfdFZ1eVhEcXlBSlBLTEhyWk5odWlMRlNwcWdTWDVZWUxMWDMwbExzOUFIeXZ1VUkzNUhrUGxiZHB5VHJSdmRNdTNPUU00S3I5dkZnbERQRE43eGJSZjJEdEhETEdxYzEzbGQw?oc=5
+   - **Thesis:** AI governance and reimbursement will be major health policy issues in 2027&nbsp;&nbsp;Radiology Business
+   - **Hypothesis-ek:** H63 (Legal Entity / Human-Centered Governance)
+   - **Megerősítés:** A signal meglévő governance hypothesis-t erősít, új önálló hypothesis nélkül.
+
+6. **Colorado Finalizes Automated Decision-Making Technology Rules: Servicing and Collections Are In, and Human Review Gets a Commercial Reasonableness Roadmap - Consumer Financial Services Law Monitor** (0.1)
+   - **Forrás:** n/a 2026-11-23T08:00:00+00:00 — https://news.google.com/rss/articles/CBMiuAJBVV95cUxQXzdwMVdfV0xVQ1ZfM3poNjdlLWJpY3F4V2hzZnFGQXlQRzhyT0paMEVEN090VlRfNHBZNXJWeVhjU3FEUU53VTdpSXMtUzJROHNSOG1pc2hKRnFWdW0wQ3BXTDFvUG00bFdjZXA5cXNTellsT255YTBvTnhvRDFtVmpUUnlxdmpLdi1jN3BZV3NXRmM1T1dFWlpBZVNkWWdZek5PU081M2hMQWJ5YU5Kc2N0VmtGM3FnaWtRVko3SmxYVml3akp0N3FzUVBBeTU4OGZUUlo0WTNWVXlCVlRKVWl0b2tPWWE5Y2hEUG81TGIyaktNMFZTV0NqNDhCOEZieVVNdS1LNEk0QnR6U3BxSDJtZm9Cdnh4aUpDSk8zaEVuaW5lZDEtQkthOUpQSWVUQXNjR0pTdjg?oc=5
+   - **Thesis:** Colorado Finalizes Automated Decision-Making Technology Rules: Servicing and Collections Are In, and Human Review Gets a Commercial Reasonableness Roadmap&nbsp;&nbsp;Consumer Financial Services Law Monitor
+   - **Hypothesis-ek:** H62/H72 általános auditability validation
+   - **Megerősítés:** Általános agent-platform relevancia, de önálló új hypothesis nincs.
+
+7. **Read the Existential Pleas AI Agents Are Making to Philosophers - WSJ** (0)
+   - **Forrás:** n/a 2026-12-22T00:00:00+00:00 — https://news.google.com/rss/articles/CBMiogFBVV95cUxOT19ESWdIdHdxaGtpVnI0cDU5cWhqaG9rWXl2TXIzWmlablpwQmhiZ2ZZQU44bXMwaUVwbjcta1dYeFRHb2JEUENCeHFwbDI3RVRvR2R5STUyNVRENjViRUJBVmVJc29taWJKQ0JvcE9OUHdkTzRoMUpqb0p6UEo0SU5GcUlOTHpIdC1kOWRmXzR2aUpKVmNzNGdOLWZTalQ4a0E?oc=5
+   - **Thesis:** Read the Existential Pleas AI Agents Are Making to Philosophers&nbsp;&nbsp;WSJ
+   - **Hypothesis-ek:** H62/H72 általános auditability validation
+   - **Megerősítés:** Általános agent-platform relevancia, de önálló új hypothesis nincs.
+
+8. **OpenAI Wedding: What Happens When AI Agents Pursue the Wrong Goals? - HowStuffWorks** (0)
+   - **Forrás:** n/a 2026-12-21T20:08:49+00:00 — https://news.google.com/rss/articles/CBMidEFVX3lxTE82d2NRREpPNENRUE5IUnlHemE3QUNEVUhuZUc4Nm1mcWdCbW1rdFhRSGpZdXNlX2ZKVElSeFB4TUl4N3BPOEhBQTQ2RUEwa0dYYWpXdVNtN1pHNTBKZ21OTWxrN180b3ZiY2FQN1B3M0NWNHc2?oc=5
+   - **Thesis:** OpenAI Wedding: What Happens When AI Agents Pursue the Wrong Goals?&nbsp;&nbsp;HowStuffWorks
+   - **Hypothesis-ek:** H62/H72 általános auditability validation
+   - **Megerősítés:** Általános agent-platform relevancia, de önálló új hypothesis nincs.
+
+9. **Earendil releases Pi Roam, an open source agentic operating system** (0)
+   - **Forrás:** n/a 2026-12-21T17:00:00+00:00 — https://techcrunch.com/2026/12/21/earendil-releases-pi-roam-an-open-source-agentic-operating-system/
+   - **Thesis:** Earendil, the makers of the coding harness Pi, has raised $25 million in seed funding and launched Pi Roam, an open source agentic operating system.
+   - **Hypothesis-ek:** H62/H72 általános auditability validation
+   - **Megerősítés:** Általános agent-platform relevancia, de önálló új hypothesis nincs.
+
+10. **AI agent Instinct now lets you browse Amazon, but you’ll need to use Alexa to check out** (0)
+   - **Forrás:** n/a 2026-12-21T14:52:36+00:00 — https://techcrunch.com/2026/12/21/ai-agent-instinct-now-lets-you-browse-amazon-but-youll-need-to-use-alexa-to-check-out/
+   - **Thesis:** Amazon and Instinct teamed up on agentic commerce -- but Amazon's deal keeps Alexa in the loop.
+   - **Hypothesis-ek:** H62/H72 általános auditability validation
+   - **Megerősítés:** Általános agent-platform relevancia, de önálló új hypothesis nincs.
+
+### Nincs Új Hypothesis (Mai Signal Kontextus)
+
+A mai jelek a meglévő hypothesis poolt validálják. Nem kell új H-számot nyitni; a piac/technológia ugyanazokat a vevői problémákat teszi konkrétabbá: audit proof chain, human-centered mandate, selective oversight, ensemble trust, semantic/representation integrity.
+
+**Megerősített Hypothesis Pool:**
+- **H66** (Oversight Incentive / Delay Risk): mai signalok által megerősítve
+- **H107** (Runtime Autonomy Control): mai signalok által megerősítve
+- **H62** (Proof Chain): mai signalok által megerősítve
+- **H63** (Legal Entity / Human-Centered Governance): mai signalok által megerősítve
+
+### Top 3 Opportunity
+
+**1. Human-Centered Agent Governance Evidence Pack (H63 + H72 + H62)**
+- **Szövegkörnyezet:** Human cognition/culture/values + auditable deep-research workflows + domain verification.
+- **Opportunity:** governance evidence pack: mandate, value/rubric snapshot, decision transcript, source proof chain, domain self-check.
+- **Kísérlet:** Navibase/Leoni high-risk run proof receipt: input hash, tool trace, policy/rubric snapshot, human approval point.
+
+**2. Selective Oversight & Delay-Stability Monitor (H66 + H107)**
+- **Szövegkörnyezet:** Delay-induced instability + runtime adaptation/resource constraints.
+- **Opportunity:** approval-point optimizer: high-leverage gate detection, delay budget, routine auto-approve, regression alert.
+- **Kísérlet:** mérni approval latency-t és override rate-et Leoni cron/agent workflowkon; jelölni a késleltetésre érzékeny döntési pontokat.
+
+**3. Ensemble Trust / Research-Agent Audit Service (H87 + H101 + H104)**
+- **Szövegkörnyezet:** agent-agent trust mérhetőség + benchmark construction + deep research multi-agent audit.
+- **Opportunity:** ensemble trust profile és DRA audit template: pairwise verification cost, trust recovery SLA, planning DAG proof.
+- **Kísérlet:** 3-4 agent decision DAG stress-test: hamis jel injektálás, verification-cost mérés, recovery idő.
+
+### Conclusion
+
+**2026-12-22 radar delta:**
+- **Nincs új hypothesis:** consolidated pool validáció folytatódik
+- **Kritikus konvergencia:** human-centered governance + auditable deep-research + ensemble trust + delay-aware oversight
+- **Next radar checkpoint:** következő napi signal report után
