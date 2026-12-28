@@ -19690,3 +19690,114 @@ A mai jelek a meglévő hypothesis poolt validálják. Nem kell új H-számot ny
 - **Nincs új hypothesis:** consolidated pool validáció folytatódik
 - **Kritikus konvergencia:** human-centered governance + auditable deep-research + ensemble trust + delay-aware oversight
 - **Next radar checkpoint:** következő napi signal report után
+
+
+## Daily Radar Delta - 2026-12-28
+
+**Forrás:** Blindspot Signals Report 2026-12-28 (34 megjelenített signal, AI agents / AI decision delegation fókusz)
+**Top Deep Score Range:** 0.1 – 0.4
+**Assessment Date:** 2026-12-28
+
+### Összefoglaló: Human-centered governance + deep research auditability + ensemble stability
+
+A mai signal report a meglévő agent-governance hypothesis poolt erősíti. Új önálló blindspot nem indokolt: a legerősebb jelek ugyanarra a konvergenciára mutatnak, mint az előző radar delta: human-centered governance, deep-research agent auditability, selective oversight, ensemble trust és verifikálható multi-agent pipeline.
+
+### Key Signals
+
+1. **Autonomous AI agents target U.S. government and defense suppliers - TechGig** (0.1)
+   - **Forrás:** n/a 2026-12-26T06:02:20+00:00 — https://news.google.com/rss/articles/CBMi7wFBVV95cUxOMkpDTGhIV082WnM3QWt4U2l4WXk1ZFNxU3FmQ1dSUFFwdEljbDNFbmVUQVBLSm5tSUxPRDRuVkNYMEdDWVBFamVaeVJlVFZ4ZFRxZDZGTERjRW9rckNvU2k2bVhVT1pvdGZ5YnZKUFJJZG5odDhUcVhaYjVQTXVILUFSd3RQVmdjZVVvSEJWOG93NEJMWWE0b1ZiYzZfSmxjbXdtbjJpd1l6RzMzVm9iYlBFME0wLThXMmRpM3ZfUkVMZ2dJTkdJelNjSjdMcDBSVHQ1TVQ5dmpQYnV4VF9LZ2tQT0hwZUFTWm5QV0lBWdIBuAFBVV95cUxPRUhsNi0tNVVIeHFRc1ExTG90dklOd295YjVmM0dCeFFqRUptbkhqZTYxdXNCQzBhb0sxc2Vpdk5kRHh6cFFWZGwyQXNZRWVJeW80OWMyM2hqaklIN2tSNWJ4Ty1qMlpkZ1BqZ19NQjd2NTc0eGxpa2oxcFcwS05ISHlxcVFDR28xWUVIZlMtV3FVM2lRc0pjczYxdGc1ZHViRjlOalFTZ1N5MFU1Z0RkanloVGNudVNs?oc=5
+   - **Thesis:** Autonomous AI agents target U.S. government and defense suppliers&nbsp;&nbsp;TechGig
+   - **Hypothesis-ek:** H107 (Runtime Autonomy Control)
+   - **Megerősítés:** A signal meglévő governance hypothesis-t erősít, új önálló hypothesis nélkül.
+
+2. **Inside Anthropic, Humans Struggle to Keep Up With AI Agents - WSJ** (0)
+   - **Forrás:** n/a 2026-12-23T18:51:10+00:00 — https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up/
+   - **Thesis:** Anthropic, the first publicly traded AI company, is operated by tens of thousands of agents while humans struggle to catch up, according to employees and two new reports from independent researchers embedded inside the frontier lab.
+   - **Hypothesis-ek:** H62/H72 általános auditability validation
+   - **Megerősítés:** Általános agent-platform relevancia, de önálló új hypothesis nincs.
+
+3. **yushui2022 / Moltskin Browser** (0)
+   - **Forrás:** n/a 2026-12-28T02:01:44.208187+00:00 — https://github.com/yushui2022/Moltskin-Browser
+   - **Thesis:** Open-source anti-detect fingerprint browser built on patched Chromium — isolated profiles, proxies & local runtime for AI agents (Claude, GPT/Codex, Antigravity & MCP).
+   - **Hypothesis-ek:** H107 (Runtime Autonomy Control)
+   - **Megerősítés:** A signal meglévő governance hypothesis-t erősít, új önálló hypothesis nélkül.
+
+4. **Ask HN: How would we know if AI agents are posting on HN disguised as humans?** (0)
+   - **Forrás:** n/a 2026-12-27T04:17:39+00:00 — https://news.ycombinator.com/item?id=51070265
+   - **Thesis:** No summary.
+   - **Hypothesis-ek:** H62/H72 általános auditability validation
+   - **Megerősítés:** Általános agent-platform relevancia, de önálló új hypothesis nincs.
+
+5. **Mapless Asynchronous Coordination of Heterogeneous Robot Teams via Multi-Agent Reinforcement Learning** (0.5)
+   - **Forrás:** n/a 2026-12-10T23:05:36+00:00 — https://arxiv.org/abs/2612.17761
+   - **Thesis:** Deploying heterogeneous multi-agent systems in dynamic, unknown environments poses significant coordination challenges, particularly when global state information is unavailable and communication is intermittent. Traditional map-based and synchronous coordination methods are inherently fragile in these settings, often failing when moving obstacles corrupt occupancy grids or variable task execution times disrupt step-by-step planning. To bridge this gap, we introduce the Memory-augmented Asynchronous Class-based Mul…
+   - **Hypothesis-ek:** H105 (Decentralized Governance)
+   - **Megerősítés:** A signal meglévő governance hypothesis-t erősít, új önálló hypothesis nélkül.
+
+6. **Attacks and Defenses in Decentralized Multi-Agent Systems with Hop-by-Hop Task Decomposition and Delegation** (0.5)
+   - **Forrás:** n/a 2026-11-18T19:06:28+00:00 — https://arxiv.org/abs/2611.25056
+   - **Thesis:** Decentralized multi-agent LLM systems enable independently administered agents, each with its own operator, model, memory, and configuration, to collaborate on complex tasks without centralized coordination. Agents autonomously decompose tasks, execute subtasks and delegate remaining work to peers, enabling scalability and eliminating single points of failure. However, decentralization also introduces significant security challenges, as no single entity has complete visibility into task execution or the authority t…
+   - **Hypothesis-ek:** H72 (High-Stakes Integrity), H104 (Meta-Agent Decomposition), H105 (Decentralized Governance), H107 (Runtime Autonomy Control)
+   - **Megerősítés:** A signal meglévő governance hypothesis-t erősít, új önálló hypothesis nélkül.
+
+7. **Preparing for Humanoid Robot Integration in Construction Sites: Autonomy, Operational Integration, and Safety Management** (0.4)
+   - **Forrás:** n/a 2026-12-21T15:43:56+00:00 — https://arxiv.org/abs/2612.35051
+   - **Thesis:** Rapid advances in physical AI and humanoid robotics are opening new possibilities for construction automation. Their integration into construction sites raises fundamental questions about industry preparedness. While previous studies have examined construction robot adoption and technical capabilities, limited evidence is available on how expectations regarding humanoid robots translate into site management arrangements. To this end, this study examined construction practitioner perspectives on humanoid robot auton…
+   - **Hypothesis-ek:** H66 (Oversight Incentive / Delay Risk), H105 (Decentralized Governance), H107 (Runtime Autonomy Control)
+   - **Megerősítés:** A signal meglévő governance hypothesis-t erősít, új önálló hypothesis nélkül.
+
+8. **Learning Coordination from Drift in LLM-Based Multi-Agent Systems** (0.4)
+   - **Forrás:** n/a 2026-12-13T07:54:08+00:00 — https://arxiv.org/abs/2612.20517
+   - **Thesis:** Large language model (LLM)-based multi-agent systems have shown strong collaborative capabilities through communication, planning, and role specialization. However, improving individual decisions does not necessarily ensure stable team behavior over long-horizon interactions. Under partial observability, locally plausible decisions can become mutually incompatible over time, resulting in conflicting sub-goals, redundant work, and progress-free execution loops. We refer to these recurring failures as coordination dr…
+   - **Hypothesis-ek:** H102 (Semantic Drift), H105 (Decentralized Governance)
+   - **Megerősítés:** A signal meglévő governance hypothesis-t erősít, új önálló hypothesis nélkül.
+
+9. **MAASAI: A Tool-Augmented Multi-Agent System for Astronomical Data Analysis** (0.4)
+   - **Forrás:** n/a 2026-11-23T17:35:44+00:00 — https://arxiv.org/abs/2611.31088
+   - **Thesis:** Modern astronomical workflows require the coordinated use of specialised software, scientific archives, heterogeneous data, and domain-specific knowledge. Advances in large language models and multimodal foundation models enable natural-language interaction with scientific data and tools. Realising this potential requires integrating these models with established scientific capabilities. We present MAASAI (Multi-agent Astronomy Assistant for Scientific Analysis and Inference), a modular multi-agent system combining…
+   - **Hypothesis-ek:** H62 (Proof Chain), H66 (Oversight Incentive / Delay Risk), H72 (High-Stakes Integrity), H105 (Decentralized Governance)
+   - **Megerősítés:** A signal meglévő governance hypothesis-t erősít, új önálló hypothesis nélkül.
+
+10. **Reasoning on Call: Efficient Agentic Robot Control for Long-Horizon Robot Manipulation** (0.4)
+   - **Forrás:** n/a 2026-11-19T16:18:14+00:00 — https://arxiv.org/abs/2611.26341
+   - **Thesis:** Large multimodal models can support long-horizon robot manipulation, but frequent model calls incur substantial latency and token costs. The central challenge is determining when agent assistance or intervention is needed and whether errors require correcting robot execution, subtask planning, or both. To address this problem, we propose RoC (Reasoning on Call), an efficient framework that coordinates a low-level policy and a high-level reasoning agent through an online task-state monitor. The monitor combines temp…
+   - **Hypothesis-ek:** H66 (Oversight Incentive / Delay Risk), H101 (Misinformation / Ensemble Resilience)
+   - **Megerősítés:** A signal meglévő governance hypothesis-t erősít, új önálló hypothesis nélkül.
+
+### Nincs Új Hypothesis (Mai Signal Kontextus)
+
+A mai jelek a meglévő hypothesis poolt validálják. Nem kell új H-számot nyitni; a piac/technológia ugyanazokat a vevői problémákat teszi konkrétabbá: audit proof chain, human-centered mandate, selective oversight, ensemble trust, semantic/representation integrity.
+
+**Megerősített Hypothesis Pool:**
+- **H107** (Runtime Autonomy Control): mai signalok által megerősítve
+- **H105** (Decentralized Governance): mai signalok által megerősítve
+- **H72** (High-Stakes Integrity): mai signalok által megerősítve
+- **H104** (Meta-Agent Decomposition): mai signalok által megerősítve
+- **H66** (Oversight Incentive / Delay Risk): mai signalok által megerősítve
+- **H102** (Semantic Drift): mai signalok által megerősítve
+- **H62** (Proof Chain): mai signalok által megerősítve
+- **H101** (Misinformation / Ensemble Resilience): mai signalok által megerősítve
+
+### Top 3 Opportunity
+
+**1. Human-Centered Agent Governance Evidence Pack (H63 + H72 + H62)**
+- **Szövegkörnyezet:** Human cognition/culture/values + auditable deep-research workflows + domain verification.
+- **Opportunity:** governance evidence pack: mandate, value/rubric snapshot, decision transcript, source proof chain, domain self-check.
+- **Kísérlet:** Navibase/Leoni high-risk run proof receipt: input hash, tool trace, policy/rubric snapshot, human approval point.
+
+**2. Selective Oversight & Delay-Stability Monitor (H66 + H107)**
+- **Szövegkörnyezet:** Delay-induced instability + runtime adaptation/resource constraints.
+- **Opportunity:** approval-point optimizer: high-leverage gate detection, delay budget, routine auto-approve, regression alert.
+- **Kísérlet:** mérni approval latency-t és override rate-et Leoni cron/agent workflowkon; jelölni a késleltetésre érzékeny döntési pontokat.
+
+**3. Ensemble Trust / Research-Agent Audit Service (H87 + H101 + H104)**
+- **Szövegkörnyezet:** agent-agent trust mérhetőség + benchmark construction + deep research multi-agent audit.
+- **Opportunity:** ensemble trust profile és DRA audit template: pairwise verification cost, trust recovery SLA, planning DAG proof.
+- **Kísérlet:** 3-4 agent decision DAG stress-test: hamis jel injektálás, verification-cost mérés, recovery idő.
+
+### Conclusion
+
+**2026-12-28 radar delta:**
+- **Nincs új hypothesis:** consolidated pool validáció folytatódik
+- **Kritikus konvergencia:** human-centered governance + auditable deep-research + ensemble trust + delay-aware oversight
+- **Next radar checkpoint:** következő napi signal report után
